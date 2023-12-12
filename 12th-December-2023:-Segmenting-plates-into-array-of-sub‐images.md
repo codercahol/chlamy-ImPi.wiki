@@ -17,6 +17,11 @@ All plates (except the 10x24) test plate were automatically detected to have 384
 
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/6ef8267b-c7be-4e56-890d-877dccb7ae37)
 
+For example:
+
+![0_grid](https://github.com/codercahol/chlamy-ImPi/assets/11088372/0730f3fd-7483-482e-aca7-29598b22020f)
+
+
 
 ## 2. Number of timepoints
 
