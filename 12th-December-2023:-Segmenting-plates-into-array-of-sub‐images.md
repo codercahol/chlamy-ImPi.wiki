@@ -64,7 +64,7 @@ This looks correct in that the top left grid cell image is showing some fluoresc
 
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/4cb141bd-aa38-4074-9a1f-0abeb985f603)
 
-This is a measure which I came up with to test whether fluorescence was overflowing the individual well images. If the mask touches the edge of the image at any point, this counts as an overlap. The plot above shows that with the current algorithm only a single plate exhibits overlapping masks, which was the test plate `20230323 3h-3h Y(II)`:
+This is a measure which I came up with to test whether fluorescence was overflowing the individual well images. If the mask touches the edge of the image at any point, this counts as an overlap. This should help find errors either with grid positioning or thresholding. The plot above shows that with the current algorithm only a single plate exhibits overlapping masks, which was the test plate `20230323 3h-3h Y(II)`:
 
 ![mask_array](https://github.com/codercahol/chlamy-ImPi/assets/11088372/fa6c5221-ca90-4bcd-b3aa-091d4efe5bfc)
 ![0](https://github.com/codercahol/chlamy-ImPi/assets/11088372/268d361d-c05d-42bf-8819-e1e0259c04a2)
