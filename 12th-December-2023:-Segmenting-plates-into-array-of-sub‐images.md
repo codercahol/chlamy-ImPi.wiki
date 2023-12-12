@@ -25,7 +25,9 @@ For example:
 
 ## 2. Number of timepoints
 
-TODO
+![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/c15c23cd-64f2-4326-8748-515c82b2182a)
+
+Mostly 88 or 168, but with a number of other values - is this expected?
 
 
 ## 3. Number of empty wells
@@ -38,12 +40,9 @@ The z-averaged (over 328 time points) image is:
 
 ![avg](https://github.com/codercahol/chlamy-ImPi/assets/11088372/29e22202-08e1-4865-9151-f9890bb7bf21)
 
-The first time point is:
+Comparing the first and last time points:
 
 ![0](https://github.com/codercahol/chlamy-ImPi/assets/11088372/31bdb92c-eb1d-4271-a158-bb11afb85494)
-
-The last time point is:
-
 ![327](https://github.com/codercahol/chlamy-ImPi/assets/11088372/812bd231-b11f-4a9d-a918-93044a1a8138)
 
 The mask array is:
@@ -61,6 +60,30 @@ This looks correct in that the top left grid cell image is showing some fluoresc
 ![mask_array](https://github.com/codercahol/chlamy-ImPi/assets/11088372/31c1b75b-75a0-49e8-9c40-c1de18f1b177)
 
 
+## 4. Number of overlapping well masks
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/4cb141bd-aa38-4074-9a1f-0abeb985f603)
+
+This is a measure which I came up with to test whether fluorescence was overflowing the individual well images. If the mask touches the edge of the image at any point, this counts as an overlap. The plot above shows that with the current algorithm only a single plate exhibits overlapping masks, which was the test plate `20230323 3h-3h Y(II)`:
+
+![mask_array](https://github.com/codercahol/chlamy-ImPi/assets/11088372/fa6c5221-ca90-4bcd-b3aa-091d4efe5bfc)
+![0](https://github.com/codercahol/chlamy-ImPi/assets/11088372/268d361d-c05d-42bf-8819-e1e0259c04a2)
+
+
+The fact that no other overlapping masks were detected may indicate that our threshold used to compute the mask is too high, and perhaps we are under-segmenting the fluorescence area.
+
+
+## 5. Thresholds used to compute mask
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/79a97d5c-357b-4893-ade1-0022b8226096)
+
+The outlying value corresponds to the plate `20231202 99-M2 20h HL` which we found does not have a blank in the top left well.
+
+---
+
 # Conclusions / next steps
 
-TODO
+- The image analysis pipeline to divide each image into an array of single-well images is working.
+- There appear to be quite a few issues in the data where multiple plate images have ended up stacked together.
+- We should look a bit further into the threshold value used to compute the mask, and think of a way to make this value robust to the case where the top left well is not blank (to fix `20231202 99-M2 20h HL`)
+- Start looking at the next step in the pipeline - computing NPQ?
