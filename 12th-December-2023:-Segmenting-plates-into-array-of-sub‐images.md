@@ -13,7 +13,7 @@ Processing failed on two images: `20231014 99-M3 20h ML` and `20231015 99-M4 2h-
 
 ## 1. Number of wells
 
-All plates (except the 10x24) test plate were automatically detected to have 384 (16x24) wells, showing that the automatic grid finder / segmentation code is working reliably for our plates.
+All plates (except the 10x24 test plate) were automatically detected to have 384 (16x24) wells, showing that the automatic grid finder / segmentation code is working reliably for our plates.
 
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/6ef8267b-c7be-4e56-890d-877dccb7ae37)
 
