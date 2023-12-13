@@ -84,6 +84,6 @@ The outlying value corresponds to the plate `20231202 99-M2 20h HL` which we fou
 # Conclusions / next steps
 
 - The image analysis pipeline to divide each image into an array of single-well images is working.
-- There appear to be quite a few issues in the data where multiple plate images have ended up stacked together.
+- There appear to be quite a few issues in the data where multiple plate images have ended up stacked together. Maybe we can automatically detect these cases from the name and number of frames?
 - We should look a bit further into the threshold value used to compute the mask, and think of a way to make this value robust to the case where the top left well is not blank (to fix `20231202 99-M2 20h HL`)
 - Start looking at the next step in the pipeline - computing NPQ?
