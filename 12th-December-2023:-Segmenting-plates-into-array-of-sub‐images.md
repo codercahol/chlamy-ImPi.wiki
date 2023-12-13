@@ -87,3 +87,10 @@ The outlying value corresponds to the plate `20231202 99-M2 20h HL` which we fou
 - There appear to be quite a few issues in the data where multiple plate images have ended up stacked together. Maybe we can automatically detect these cases from the name and number of frames?
 - We should look a bit further into the threshold value used to compute the mask, and think of a way to make this value robust to the case where the top left well is not blank (to fix `20231202 99-M2 20h HL`)
 - Start looking at the next step in the pipeline - computing NPQ?
+
+# Comments from Adrien
+It looks pretty good! In relationship with your final points: 
+- When there are multiple plates imaged, we will redo the analysis
+- The issue with the top left corner not being blank should not happen again so IDT it's a big problem
+- Next step in the pipeline would be looking at the yield of PSII (Y(II)), which will be informative for looking at strains with a better efficiency or sensitive to light 
+
