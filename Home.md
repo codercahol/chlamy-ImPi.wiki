@@ -6,3 +6,7 @@ Welcome to the chlamy-ImPi wiki!
 Add links here as new updates are posted
 
 1. [12th December 2023: Segmenting plates in array of subimages](https://github.com/codercahol/chlamy-ImPi/wiki/12th-December-2023:-Segmenting-plates-into-array-of-sub%E2%80%90images)
+
+2. [18th Dec 2023: Data Exploration](https://github.com/codercahol/chlamy-ImPi/wiki/18th-Dec-2023:-Data-Exploration)
+
+3. [19th Dec 2023: Improving robustness of well segmentation](https://github.com/codercahol/chlamy-ImPi/wiki/19th-Dec-2023:-Improving-robustness-of-well-segmentation)
