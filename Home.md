@@ -10,3 +10,4 @@ Add links here as new updates are posted
 2. [18th Dec 2023: Data Exploration](https://github.com/codercahol/chlamy-ImPi/wiki/18th-Dec-2023:-Data-Exploration)
 
 3. [19th Dec 2023: Improving robustness of well segmentation](https://github.com/codercahol/chlamy-ImPi/wiki/19th-Dec-2023:-Improving-robustness-of-well-segmentation)
+4. [19th Dec 2023: Comparing different masking methods](https://github.com/codercahol/chlamy-ImPi/wiki/19th-Dec-2023:-Comparing-different-masking-methods)
