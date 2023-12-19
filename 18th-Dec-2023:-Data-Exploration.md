@@ -42,6 +42,56 @@ Some initial observations:
 
 
 
-# 3. Number of blank wells
+# 3. Single-well intensity histograms
 
-TODO
+This animation loops over every plate, and plots a combined intensity histogram from all 384 wells on that plate. In other words, after splitting the original image into 384 small well images, we then compute the intensity histogram (using all 88/168 time points), and overlay all these histograms on the same axis. 
+
+This is good to sanity check the thresholding and check for anomalous data. You can also nicely observe the separation between the blank wells and the non-blank wells. The individual plots are also shown after the animation for completeness.
+
+![output](https://github.com/codercahol/chlamy-ImPi/assets/11088372/03c996d0-bb03-4340-9cd6-8612a2fc072f)
+
+![20231016 99-M5 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/9906fdc7-9edc-450f-ac53-91fde5e25732)
+![20231018 2-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/e60d28ab-8326-4657-be0e-6eb534f65260)
+![20231020 2-M3 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/e49a9a02-93c1-44a7-8e41-b3ca5aa3333d)
+![20231021 2-M4 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/0c142065-ae3b-4369-bc74-b19c9905dc76)
+![20231023 2-M6 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/aa9e8989-cfce-4d1b-94ef-8adb3b32078c)
+![20231024 3-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/fedc2031-ca72-4d9d-b077-8cb83012e220)
+![20231025 3-M2 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/584ea8d9-ca34-4043-b8f4-e8fb79bbc06f)
+![20231026 3-M3 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/e3cf72c7-1e08-4637-af27-a02de9723f74)
+![20231027 3-M4 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/4e0113e9-26fd-400e-8994-0fb5aca91926)
+![20231029 03-M6 30s-30s_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/2f05208d-880b-428f-9acf-7e458b8cb645)
+![20231031 4-M2 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/7103e24f-d5d7-4cc7-bcae-4862ddad01a2)
+![20231101 4-M3 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/6831daac-3b17-4bb9-9f96-31c4a763abff)
+![20231102 4-M4 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/58a5e8d9-6388-41fe-a8c1-62ebe8f5d941)
+![20231103 4-M5 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/ef49278f-4c7b-446a-a362-882d2c67509e)
+![20231104 4-M5 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/61855f2f-8cd1-426c-9144-fdd631023939)
+![20231105 5-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/75dc356d-bbb4-4f9d-b7ec-b7b242e8efc8)
+![20231106 5-M2 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/ff26e8c2-bfd6-4f60-b6d2-ae660c55676c)
+![20231107 5-M3 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/e6b53b90-4d2b-4e95-b198-a827cbca67a5)
+![20231108 5-M4 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/12ba0a7a-d994-4048-a9ce-4c311dd855f8)
+![20231109 5-M5 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/fcfcd169-e9f9-433d-9395-1af4b266b835)
+![20231110 5-M6 30s-30s_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/7930ad13-e10d-4960-b9a6-f9afc4f0664c)
+![20231111 6-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/4a7d03df-5813-4cff-ba65-c372db7fcb18)
+![20231112 6-M2 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/07c9a1dd-5439-4841-98bc-c670c3a4b54d)
+![20231113 6-M3 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/fd88260b-e472-4055-afbe-aff8cc6828ea)
+![20231114 6-M5 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/106cffa2-73e9-45df-ae1d-a13caa5d78a5)
+![20231115 6-M6 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/05d2dbcc-b1fa-4b38-859d-e3b09c812f44)
+![20231116 6-M4(backup) 30s-30s_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/830babd3-087f-40e4-a5e0-f7fdf42a5624)
+![20231117 7-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/ac392b91-a5de-46d1-959a-ee55551ae280)
+![20231118 7-M2 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/4bfa387c-7884-4269-9481-2f9b17fe4fe6)
+![20231119 07-M3 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/64954c04-81a0-4807-b5c8-af5319b2d93a)
+![20231120 7-M4 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/8774e34d-3f20-4bfa-beef-1f6bb432f383)
+![20231121 7-M5 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/fa15d92e-c3e3-4f8b-88d9-8139e3db7623)
+![20231122 7-M6 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/697e89a5-99f5-47b0-a663-90dcc8c37fab)
+![20231201 99-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/8fa92a16-9dd4-4171-8b0a-3a1780b8d57c)
+![20231202 99-M2 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/1d869e1c-1852-41a8-bb59-2417dac496aa)
+![20231203 99-M3 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/378e2336-5bea-4d83-a580-3dbfecf35d64)
+![20231204 99-M4 2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/324d61ef-8637-4f52-a1f1-637dae9e61cb)
+![20231205 99-M5 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/7451c295-042b-4909-9586-0519ee119ec0)
+![20231206 99-M6 30s-30s_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/a97ebfe4-82b6-48ed-abc6-8e9585f10a8e)
+![20231209 9-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/5719faa5-0769-48dd-8d79-52b0009d74f8)
+![20231210 10-M2 20h HL_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/d124c2a2-5f16-4691-993a-7a95ef84e740)
+![20231211 9-M3 20h ML_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/3ffe6363-0c80-4650-bccd-a9f71b797a57)
+![20231213 9-M5_2h-2h_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/adbb9d76-c3cd-4c4a-980c-160b93192393)
+![20231214 9-M6 10min-10min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/099ca5b3-19f8-4e25-b0bd-af7ee40b47ad)
+![20231215 10-M1 1min-1min_well_hists](https://github.com/codercahol/chlamy-ImPi/assets/11088372/17b57f6d-3a86-43e7-a5d6-7f3d0c2786ca)
