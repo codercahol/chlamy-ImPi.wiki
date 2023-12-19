@@ -26,6 +26,10 @@ These measurements were obtained using the original thresholding method (mean + 
 - The middle bar plot shows the standard deviation of the Fv/Fm values for each sample. In other words, how varied this value is for each sample. Ideally it should be zero?
 - The lower plot is the least obvious. This is the trend in Fv/Fm for each sample across the six measurements. This is obtained using a linear regression to the six measurements when they are ordered. The height of the bar for a given sample indicates the change in Fv/Fm as we go from MX to M(X+1). Again, in an ideal world these would all be zero, since Fv/Fm should not change across measurements of the same plate with different growth conditions.
 
+Some initial observations:
+
+- In some cases there is a clear trend in Fv/Fm with measurement #. For example, with the WT plate, M6 has a consistently higher value than all other plates.
+
 ![2](https://github.com/codercahol/chlamy-ImPi/assets/11088372/dcdd176c-95aa-42b5-8e3d-850d13d762ad)
 ![3](https://github.com/codercahol/chlamy-ImPi/assets/11088372/629a8c09-7f17-482f-a155-083110a78069)
 ![4](https://github.com/codercahol/chlamy-ImPi/assets/11088372/56ea2404-d2d6-4028-b309-ad18aa84230e)
