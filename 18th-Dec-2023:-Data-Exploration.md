@@ -26,7 +26,16 @@ These measurements were obtained using the original thresholding method (mean + 
 - The middle bar plot shows the standard deviation of the Fv/Fm values for each sample. In other words, how varied this value is for each sample. Ideally it should be zero?
 - The lower plot is the least obvious. This is the trend in Fv/Fm for each sample across the six measurements. This is obtained using a linear regression to the six measurements when they are ordered. The height of the bar for a given sample indicates the change in Fv/Fm as we go from MX to M(X+1). Again, in an ideal world these would all be zero, since Fv/Fm should not change across measurements of the same plate with different growth conditions.
 
-TODO: plots to be added
+![2](https://github.com/codercahol/chlamy-ImPi/assets/11088372/dcdd176c-95aa-42b5-8e3d-850d13d762ad)
+![3](https://github.com/codercahol/chlamy-ImPi/assets/11088372/629a8c09-7f17-482f-a155-083110a78069)
+![4](https://github.com/codercahol/chlamy-ImPi/assets/11088372/56ea2404-d2d6-4028-b309-ad18aa84230e)
+![5](https://github.com/codercahol/chlamy-ImPi/assets/11088372/375f89f2-3a6b-4179-a687-aaefc1a2c4c9)
+![6](https://github.com/codercahol/chlamy-ImPi/assets/11088372/1c52dbf7-6d84-4d20-a258-555d946dfc04)
+![7](https://github.com/codercahol/chlamy-ImPi/assets/11088372/eb12d885-bbab-4970-a555-a672acc7701b)
+![9](https://github.com/codercahol/chlamy-ImPi/assets/11088372/484ccc36-5b88-41b7-982c-9bdfc690611d)
+![10](https://github.com/codercahol/chlamy-ImPi/assets/11088372/952f847f-9042-4a7c-a681-b2a9b0b3cf90)
+![99](https://github.com/codercahol/chlamy-ImPi/assets/11088372/6bf9a155-a6ae-4aae-a218-b0bc5a13c72f)
+
 
 
 # 3. Number of blank wells
