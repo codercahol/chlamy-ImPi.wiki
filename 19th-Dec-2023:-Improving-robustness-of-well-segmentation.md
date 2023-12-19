@@ -5,7 +5,7 @@ In our last meeting we noted a potential flaw in the well segmentation algorithm
 The new function is called `def _filter_spurious_peaks(peaks: list, threshold=0.2) -> tuple[list, float]:` in the codebase.
 I've also adjusted the default values of the LoG and peak finder functions.
 
-Here are a couple of examples of the effect of changing the threshold:
+Here are a couple of examples of the effect of changing the threshold parameter of the LoG algorithm. This finds candidate well centres, which is the basis for the automatic grid detection.
 
 ![test2_0 01](https://github.com/codercahol/chlamy-ImPi/assets/11088372/32413528-669a-45c3-a08c-16b10ba8f617)
 ![test2_0 05](https://github.com/codercahol/chlamy-ImPi/assets/11088372/25ae193b-d326-4c21-92c9-4fe4593ea319)
