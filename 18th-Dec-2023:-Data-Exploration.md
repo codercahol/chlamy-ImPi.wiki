@@ -28,7 +28,7 @@ These measurements were obtained using the original thresholding method (mean + 
 
 Some initial observations:
 
-- In some cases there is a clear trend in Fv/Fm with measurement #. For example, with the WT plate, M6 has a consistently higher value than all other plates.
+- In some cases there is a clear trend in Fv/Fm with measurement #. For example, with the WT plate, M6 has a consistently higher value than all other plates. Which correlates with a problem we had with the WT cells (there was a problem whith the cells going through the pipeline, S6 plate was punctured and cells where thrown all around the plate prior to replating M6), so there is a high likeliness of M6 cells being in a different physiological state as the others
 
 ![2](https://github.com/codercahol/chlamy-ImPi/assets/11088372/dcdd176c-95aa-42b5-8e3d-850d13d762ad)
 ![3](https://github.com/codercahol/chlamy-ImPi/assets/11088372/629a8c09-7f17-482f-a155-083110a78069)
