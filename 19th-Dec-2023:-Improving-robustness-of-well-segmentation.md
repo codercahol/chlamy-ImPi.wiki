@@ -13,7 +13,9 @@ Here are a couple of examples of the effect of changing the threshold parameter 
 ![test2_0 15000000000000002](https://github.com/codercahol/chlamy-ImPi/assets/11088372/e45604ed-7968-439b-8bc1-1eab212ae2e5)
 ![test2_0 2](https://github.com/codercahol/chlamy-ImPi/assets/11088372/15a11ca7-4cea-4b9f-9e97-00a67960f6b7)
 
+Question from Adrien:
 
+With these segmentation algorithms, are we able to clearly attribute a label to each well that contains cells for us to put a name on each well correctly? 
 
 I've added a unit test using real data to test the single-well case:
 
