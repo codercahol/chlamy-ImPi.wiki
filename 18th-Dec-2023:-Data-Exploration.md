@@ -4,7 +4,7 @@ This page describes some exploration of the data- looking at 1D profiles of fluo
 # 1. Well intensity lineouts
 
 - The following plots show a 1D line plot of the initial fluorescence intensity, extracted from a horizontal line centered over the peak of each well. They are grouped together according to the plate, so each line is a line plot of the fluorescence of a single mutant. 
-- Each plot shows all six growth conditions for a plate, but since this is the initial fluorescence, the growth conditions should not have an effect so we would expect all 6 plots to look identical.
+- Each plot shows all six treatment conditions for a plate, but since this is the initial fluorescence, the treatment conditions should not have an effect so we would expect all 6 plots to look identical.
 - We would also expect all lines on the WT plate (99) to be identical. There does appear to be less variation on this plate compared to others.
 - This is also handy to help understand our thresholding method
 
