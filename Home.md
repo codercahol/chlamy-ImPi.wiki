@@ -14,3 +14,5 @@ Add links here as new updates are posted
 4. [19th Dec 2023: Comparing different masking methods](https://github.com/codercahol/chlamy-ImPi/wiki/19th-Dec-2023:-Comparing-different-masking-methods)
 
 5. [21st Dec 2023: Spatial distribution of Fv/Fm](https://github.com/codercahol/chlamy-ImPi/wiki/21st-Dec-2023:-Spatial-distribution-of-Fv-Fm)
+
+6. [13th Jan 2024: Normalisation of Y(II)](https://github.com/codercahol/chlamy-ImPi/wiki/13th-Jan-2024:-Normalisation-based-on-Fv-Fm)
