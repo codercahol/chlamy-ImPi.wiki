@@ -17,6 +17,6 @@ Add links here as new updates are posted
 
 6. [13th Jan 2024: Normalisation of Y(II)](https://github.com/codercahol/chlamy-ImPi/wiki/13th-Jan-2024:-Normalisation-based-on-Fv-Fm)
 
-7. [15th Jan 2024: GMM clustering](https://github.com/codercahol/chlamy-ImPi/wiki/15th-Jan-2024:-Initial-data-analysis-1)-GMM-clustering)
+7. [15th Jan 2024: GMM clustering](https://github.com/codercahol/chlamy-ImPi/wiki/15th-Jan-2024:-Initial-data-analysis-1:-GMM-clustering)
 
 8. [15th Jan 2024: Euclidean distance outlier detection](https://github.com/codercahol/chlamy-ImPi/wiki/15th-Jan-2024:-Initial-data-analysis-2:-Pairwise-distance-metric)
