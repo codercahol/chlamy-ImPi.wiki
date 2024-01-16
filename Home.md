@@ -16,3 +16,5 @@ Add links here as new updates are posted
 5. [21st Dec 2023: Spatial distribution of Fv/Fm](https://github.com/codercahol/chlamy-ImPi/wiki/21st-Dec-2023:-Spatial-distribution-of-Fv-Fm)
 
 6. [13th Jan 2024: Normalisation of Y(II)](https://github.com/codercahol/chlamy-ImPi/wiki/13th-Jan-2024:-Normalisation-based-on-Fv-Fm)
+
+7. [15th Jan 2024: GMM clustering](https://github.com/codercahol/chlamy-ImPi/wiki/15th-Jan-2024:-Initial-data-analysis-1)-GMM-clustering)
