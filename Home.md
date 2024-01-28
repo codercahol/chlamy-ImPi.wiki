@@ -20,3 +20,5 @@ Add links here as new updates are posted
 7. [15th Jan 2024: GMM clustering](https://github.com/codercahol/chlamy-ImPi/wiki/15th-Jan-2024:-Initial-data-analysis-1:-GMM-clustering)
 
 8. [15th Jan 2024: Euclidean distance outlier detection](https://github.com/codercahol/chlamy-ImPi/wiki/15th-Jan-2024:-Initial-data-analysis-2:-Pairwise-distance-metric)
+
+9. [28th Jan 2024: Gaussian process with hypothesis testing](https://github.com/codercahol/chlamy-ImPi/wiki/28th-Jan-2024:-Gaussian-process---significance-testing)
