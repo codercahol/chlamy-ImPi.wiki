@@ -31,6 +31,15 @@ Finally, for each of the ~3000 mutants, we can compute a likelihood, a Mahalanob
 
 ![gp_fig_4](https://github.com/codercahol/chlamy-ImPi/assets/11088372/f570b15e-9b3b-4ec7-9e0a-1fac9cea3343)
 
+Using a p-value of 5%, we get the following results from our hypothesis testing:
+
+```
+Number of mutants which are likely to be WT: 511
+Number of mutants which are significantly different to WT: 2274
+```
+
+Is this expected, biologically speaking?
+
 
 # Limitations
 
