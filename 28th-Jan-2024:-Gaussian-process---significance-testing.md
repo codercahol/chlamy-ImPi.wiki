@@ -45,6 +45,16 @@ Is this expected, biologically speaking?
 
 This is just a very brief sketch of how this approach could be used. Of all the approaches so far, I think this is worth pursuing and building into a publication quality approach for outlier detection. However at present there are two glaring issues which need to be addressed. First, we are currently not grouping results by gene, and filtering out genes which are inconsistent between replicates. This method would need to be extended somehow to also do this (I have commented in the code one possible approach). Second, we are finding outliers by running thousands of significance tests and so must be very careful to think about what is valid statistically to ensure we aren't accidentally p-hacking. One of the advantages of this approach however, is that we can control our expected false positive and false negative rates. 
 
+# Appendix 1:
 
+I think that the suprisingly high null hypothesis rejection rate is because individual sequences are quite noisy, and learning the covariance matrix from a large number of WT wells tends to smooth out this variation? Perhaps we should apply a rolling average to the input data. This changes the entire output from:
+
+![gp_fig_5](https://github.com/codercahol/chlamy-ImPi/assets/11088372/220c62b0-3b91-4402-804f-a6365a3dc819)
+
+To (9-point rolling average):
+
+![gp_fig_6](https://github.com/codercahol/chlamy-ImPi/assets/11088372/3b57d6f0-56d6-42cc-bdbc-7b752006f1d8)
+
+And increases the number of successful null hypotheses from 500 to 700.
 
 
