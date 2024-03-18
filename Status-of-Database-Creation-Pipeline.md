@@ -37,5 +37,7 @@ Fraction of NaN timeseries: 0.08250612745098039
 Number of NaN timeseries: 2693
 ```
 
+the light/dark pairing might be off -- this is all due to Fv/Fm's being off
+
 ### Summary
 Out of 33792 wells with data collected, 29947 wells or 88.6% have the full set of valid data checked specified by these checks.
