@@ -16,6 +16,8 @@ Out of 33792 unique wells:
 Fraction duplicated: 0.06818181818181818
 Number Duplicated: 2304
 ```
+Notes - duplicated plates might be real duplicates from the 99 well plates -> solution is on the gdrive side - duplicate files need to be removed)
+
 2. **Correct number of frames**
 
 ![Screenshot 2024-03-18 at 12 44 11 PM](https://github.com/codercahol/chlamy-ImPi/assets/5104722/a186cc6a-c2c7-4c6e-bc47-680be303378d)
