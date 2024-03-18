@@ -27,6 +27,7 @@ Fraction with too many frames: 0.03409090909090909
 Number with too many frames: 1152
 ```
 plates with extra frames should be discarded
+
 3. **Valid Y(II) values**
 
 ![Screenshot 2024-03-18 at 1 23 47 PM](https://github.com/codercahol/chlamy-ImPi/assets/5104722/046bac52-58bb-4c88-b83b-6eeae0672f4e)
