@@ -1,5 +1,10 @@
 Welcome to the chlamy-ImPi wiki!
 
+# Validation of the Data Processing Workflow
+
+1. Well Segmentation - ToDo
+2. [Database Creation](https://github.com/codercahol/chlamy-ImPi/wiki/Status-of-Database-Creation-Pipeline)
+
 
 # Work update pages
 
