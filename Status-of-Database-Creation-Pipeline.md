@@ -5,9 +5,9 @@ Together the well id (row x column), plate number (1-20 or 99) and measurement i
 
 # Targets
 1. No duplicated rows
-2. 100% of the rows should have a number of frames = 82 or 164
+2. 100% of the rows should have a number of frames = 84 or 164
 3. 100% of Y(II) values are floats (and not NaNs)
-    1. counting by actual Y(II) values -- i.e. each row has 41 or 82 values, and a fraction is reported for each row
+    1. counting by actual Y(II) values -- i.e. each row has 41 or 81 values, and a fraction is reported for each row
 
 ## 3/18/24
 1. **Duplicated rows**
