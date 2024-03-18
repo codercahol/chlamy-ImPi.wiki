@@ -41,3 +41,7 @@ the light/dark pairing might be off -- this is all due to Fv/Fm's being off
 
 ### Summary
 Out of 33792 wells with data collected, 29947 wells or 88.6% have the full set of valid data checked specified by these checks.
+
+
+other notes:
+make sure that the Fv/Fm of the 3 WT's is different from the previous day
