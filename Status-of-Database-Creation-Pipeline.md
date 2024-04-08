@@ -45,3 +45,29 @@ Out of 33792 wells with data collected, 29947 wells or 88.6% have the full set o
 
 other notes:
 make sure that the Fv/Fm of the 3 WT's is different from the previous day
+
+
+## 8th April 2024 update from Murray
+
+Commit hash to reproduce: 670cee00a37c0d345d8bfba3d167417fbf3a6fee
+
+I started from the main branch, and implemented some changes in order to re-run database creation locally on my laptop. The total set of tif and csv data from the google drive came to 6.7G.
+
+### Some summary data:
+
+`Number of mutant_ID values: 6461`
+`Number of Y(II) time series which are not all NaN: 33,395`
+
+### Raw Y(II) data:
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/46229bf4-ae51-4146-a8e2-cc763fa42813)
+
+### Light regime / plate coverage:
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/1b746829-3ccd-4960-8401-49f99ddfca5a)
+
+### Number of blank wells per plate:
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/11088372/8205115c-8783-41c1-80b2-5bc209df5442)
+
+
