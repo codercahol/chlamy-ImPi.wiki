@@ -51,3 +51,14 @@ Actually, in order to reduce the variance of this normalized data, and since we 
 
 So we have $Y(II)^M_{norm} = Y(II)^M_{obs} - \frac{Y(II)^{{WT}_{1}}_{obs} + Y(II)_{obs}^{WT_{2}} + Y(II)^{{WT}_{3}}_{obs}}{3}$ = Y(II)^M_{true} - Y(II)^{WT}_{true} + \epsilon^M - \frac{\epsilon^WT_{1} \epsilon^WT_{1} + \epsilon^WT_{2} + \epsilon^WT_{3}}{3}$
 
+#### Normalization effects
+
+This normalization should remove the batch effect and thus, it should remove the part of the variance that is causes, at least across plates while not changing the variance within a plate.
+
+We confirm that this normalization has this effect : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/fcdd4bc7-0750-49b6-a57a-c47c48f16ae8)
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/8561e8c5-bb63-4fb4-83fa-b4970e109fb2)
+
+
