@@ -43,7 +43,7 @@ Once again, we find no significant difference so we move forward with the additi
 
 This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : 
 
-$Y(II)^m_{obs} - Y(II)_{obs}^{WT} = Y(II)$
+$Y(II)^m_{obs} - Y(II)_{obs}^{WT} = Y(II)^m$
 
 And $- Y(II)_{true}^{WT} + \epsilon^M - \epsilon^WT$ 
 
