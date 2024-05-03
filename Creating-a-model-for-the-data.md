@@ -12,7 +12,7 @@ Up until now, we've employed simple approaches to ensure satisfactory results. H
 In this model, we aim to account for two sources of errors: systematic error due to batch effects and random error affecting each time-point and mutant differently.
 
 The model is represented as follows:
-
+$
 \[
 Y(II)^m_{\text{obs}} = Y(II)^m_{\text{true}} + \delta_b + \epsilon^m
 \]
@@ -23,7 +23,7 @@ Where:
 - \( \delta_b \): Batch effect.
 - \( \epsilon^m \): Random error.
 
-\( \delta_b \) models homogenous biological effects, while \( \epsilon \) models random experimental errors.
+\( \delta_b \)$ models homogenous biological effects, while $\( \epsilon \)$ models random experimental errors.
 
 ---
 
