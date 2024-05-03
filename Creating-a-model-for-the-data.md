@@ -17,13 +17,13 @@ Where:
 - $Y(II)^m_{obs}$: Observed Y(II) time-series of mutant $m$.
 - $Y(II)^m_{true}$: 'True' time-series.
 - $\delta_b$ : Batch effect.
-- $\epsilon^m$ : Random error.
+- $\epsilon^m$ : Random error, i.i.d. for all $m$.
 
 $\delta_b$ models homogenous biological effects, while $\epsilon$ models random experimental errors.
 
 ---
 
-### Model checks
+### Additive batch effect checks
 
 One of the assumption we make is about the structure of the batch effect. Indeed, we model it here as an additive effect but this has to be verified. Another possibility for instance would be a scaling batch effect, ie $Y(II)^m_{obs} = \delta_b(Y(II)^m_{true} + \epsilon^m)$.
 
@@ -31,4 +31,21 @@ To check if it is additive of multiplicative, we compute the average range of Y(
 
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/e7b2bc5c-67f9-4849-a490-9cdeafb79dca)
 
+We see that this range seems homogenous between the different plates which guides us toward an additive model.
+
+We also check the variance of each time point of the time-series for each plate and light condition. Indeed if the effect was multiplicative this variance would be \delta_b^2 \cdot Var(\epsilon^m_{i}) so we should find substantial differences, whereas with an additive effect, the variance is simply Var(\epsilon^m_{i}). We thus show the average of those variances for i varying between 0 and the end of the experiment : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/cf98befe-1a90-4ad2-9952-ad187554a2b2)
+
+Once again, we find no significant difference so we move forward with the additive model.
+
+### Normalization
+
+This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : $Y(II)^M_{obs} - Y(II)^WT_{obs} = (Y(II)^M_{true} - Y(II)^WT_{true} + (\epsilon^M - \epsilon^WT)$
+
+Where Y(II)^WT_{obs} is the observed time-series of one of the Wild Type present on the plate. 
+
+Actually, in order to reduce the variance of this normalized data, and since we have three WT on each plate, we compute the mean of those three and then subtract it from the observed Y(II).
+
+So we have $Y(II)^M_{norm} = Y(II)^M_{obs} - \frac{1}{3}(Y(II)^{WT_{1}}_{obs} + Y(II)^{WT_{2}}_{obs} + Y(II)^{WT_{3}}_{obs}) = (Y(II)^M_{true} - Y(II)^WT_{true} + (\epsilon^M - \frac{1}{3}(\epsilon^WT_{1} \epsilon^WT_{1} + \epsilon^WT_{2} + \epsilon^WT_{3}))$
 
