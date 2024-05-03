@@ -43,9 +43,7 @@ Once again, we find no significant difference so we move forward with the additi
 
 This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : 
 
-$Y(II)_{obs}^m - Y(II)_{obs}^{WT} = Y(II)_{true}^{m}$
-
-And $- Y(II)_{true}^{WT} + \epsilon^M - \epsilon^WT$ 
+$Y(II)_{obs}^m - Y(II)_{obs}^{WT} = (Y(II)_{true}^{m} - Y(II)_{true}^{WT}) + (\epsilon^M - \epsilon^WT)$ 
 
 Where $Y(II)_{obs}^{WT}$ is the observed time-series of one of the Wild Type present on the plate. 
 
