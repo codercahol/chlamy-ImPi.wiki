@@ -11,12 +11,11 @@ Up until now, we've employed simple approaches to ensure satisfactory results. H
 
 In this model, we aim to account for two sources of errors: systematic error due to batch effects and random error affecting each time-point and mutant differently.
 
-The model is represented as follows:
-$ Y(II)^m_{\text{obs}} = Y(II)^m_{\text{true}} + \delta_b + \epsilon^m $
+The model is represented as follows: $Y(II)^m_{obs} = Y(II)^m_{true} + \delta_b + \epsilon^m$
 
 Where:
-- $Y(II)^m_{\text{obs}}$: Observed Y(II) time-series of mutant $m$.
-- $Y(II)^m_{\text{true}}$: 'True' time-series.
+- $Y(II)^m_{obs}$: Observed Y(II) time-series of mutant $m$.
+- $Y(II)^m_{true}$: 'True' time-series.
 - $\delta_b$ : Batch effect.
 - $\epsilon^m$ : Random error.
 
