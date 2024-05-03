@@ -41,16 +41,11 @@ Once again, we find no significant difference so we move forward with the additi
 
 ### Normalization
 
-This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : $Y(II)^m_{obs} - Y(II)_{obs}^{WT}$ 
-
-
-And $Y(II)^m_{true} - Y(II)_{true}^{WT}$ 
-
-And (\epsilon^M - \epsilon^WT)
+This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : $Y(II)^m_{obs} - Y(II)_{obs}^{WT} = Y(II)^m_{true} - Y(II)_{true}^{WT} + \epsilon^M - \epsilon^WT$ 
 
 Where $Y(II)_{obs}^{WT}$ is the observed time-series of one of the Wild Type present on the plate. 
 
 Actually, in order to reduce the variance of this normalized data, and since we have three WT on each plate, we compute the mean of those three and then subtract it from the observed Y(II).
 
-So we have $Y(II)^M_{norm} = Y(II)^M_{obs} - \frac{1}{3}(Y(II)^{{WT}_{1}}_{obs} + Y(II)_{obs}^{WT_{2}} + Y(II)^{{WT}_{3}}_{obs})$ = $(Y(II)^M_{true} - Y(II)^{WT}_{true} + (\epsilon^M - \frac{1}{3}(\epsilon^WT_{1} \epsilon^WT_{1} + \epsilon^WT_{2} + \epsilon^WT_{3}))$
+So we have $Y(II)^M_{norm} = Y(II)^M_{obs} - \frac{Y(II)^{{WT}_{1}}_{obs} + Y(II)_{obs}^{WT_{2}} + Y(II)^{{WT}_{3}}_{obs}}{3}$ = Y(II)^M_{true} - Y(II)^{WT}_{true} + \epsilon^M - \frac{\epsilon^WT_{1} \epsilon^WT_{1} + \epsilon^WT_{2} + \epsilon^WT_{3}}{3}$
 
