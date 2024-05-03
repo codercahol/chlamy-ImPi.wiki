@@ -33,7 +33,7 @@ To check if it is additive of multiplicative, we compute the average range of Y(
 
 We see that this range seems homogenous between the different plates which guides us toward an additive model.
 
-We also check the variance of each time point of the time-series for each plate and light condition. Indeed if the effect was multiplicative this variance would be \delta_b^2 \cdot Var(\epsilon^m_{i}) so we should find substantial differences, whereas with an additive effect, the variance is simply Var(\epsilon^m_{i}). We thus show the average of those variances for i varying between 0 and the end of the experiment : 
+We also check the variance of each time point of the time-series for each plate and light condition. Indeed if the effect was multiplicative this variance would be $\delta_b^2 \cdot Var(\epsilon^m_{i})$ so we should find substantial differences, whereas with an additive effect, the variance is simply $Var(\epsilon^m_{i})$. We thus show the average of those variances for i varying between 0 and the end of the experiment : 
 
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/cf98befe-1a90-4ad2-9952-ad187554a2b2)
 
@@ -41,7 +41,7 @@ Once again, we find no significant difference so we move forward with the additi
 
 ### Normalization
 
-This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : $Y(II)_{obs}^M - Y(II)_{obs}^{WT} = (Y(II)_{true}^M - Y(II)_{true}^{WT} + (\epsilon^M - \epsilon^{WT})$
+This model allows us to define a very natural normalization process. Since we want to compare the mutants to the Wild Types and get rid of the batch effect, we simply have to consider : $Y(II)^m_{obs} - $Y(II)^WT_{obs} = (Y(II)_{true}^M - Y(II)_{true}^WT + (\epsilon^M - \epsilon^WT)$
 
 Where $Y(II)_{obs}^{WT}$ is the observed time-series of one of the Wild Type present on the plate. 
 
