@@ -62,3 +62,7 @@ We confirm that this normalization has this effect :
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/8561e8c5-bb63-4fb4-83fa-b4970e109fb2)
 
 
+### Fitting a good model
+
+With this framework, we don't have to make any hypothesis on the nature of $\delta$ and $\epsilon$. But in order to quantify the probability of $Y(II)_{true}^{m}$ being different to $Y(II)_{true}^{WT}$, we have to assess the distribution of $epsilon$.
+
