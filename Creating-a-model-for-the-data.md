@@ -64,5 +64,5 @@ We confirm that this normalization has this effect :
 
 ### Fitting a good model
 
-With this framework, we don't have to make any hypothesis on the nature of $\delta$ and $\epsilon$. But in order to quantify the probability of $Y(II)_{true}^{m}$ being different to $Y(II)_{true}^{WT}$, we have to assess the distribution of $epsilon$.
+With this framework, we don't have to make any hypothesis on the nature of $\delta$ and $\epsilon$. But in order to quantify the probability of $Y(II)_{true}^{m}$ being different to $Y(II)_{true}^{WT}$, we have to assess the distribution of $\epsilon$.
 
