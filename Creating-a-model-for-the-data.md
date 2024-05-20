@@ -78,10 +78,99 @@ We overlayed the distribution of the empirical underlaying gaussian distribution
 
 We also perform a Kolmogorov-Smirnov test to compute p-values with $H_0$ being that the different time-points are drawn from gaussian distributions : 
 
+<div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
 
-y2_1 | y2_2 | y2_3 | y2_4 | y2_5 | y2_6 | y2_7 | y2_8 | y2_9 | y2_10 | ... | y2_31 | y2_32 | y2_33 | y2_34 | y2_35 | y2_36 | y2_37 | y2_38 | y2_39 | y2_40
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-0.037446 | 0.040386 | 0.049549 | 0.043652 | 0.061762 | 0.038972 | 0.050765 | 0.046857 | 0.058197 | 0.036255 | ... | 0.05818 | 0.057305 | 0.054980 | 0.034652 | 0.045091 | 0.047349 | 0.048678 | 0.038562 | 0.052576 | 0.065752
-0.640469 | 0.544557 | 0.292741 | 0.444627 | 0.102431 | 0.590274 | 0.266534 | 0.357047 | 0.142614 | 0.679844 | ... | 0.14283 | 0.154438 | 0.188977 | 0.732215 | 0.403885 | 0.344648 | 0.312579 | 0.603700 | 0.230744 | 0.069088
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
 
-<br class="Apple-interchange-newline">
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>y2_1</th>
+      <th>y2_2</th>
+      <th>y2_3</th>
+      <th>y2_4</th>
+      <th>y2_5</th>
+      <th>y2_6</th>
+      <th>y2_7</th>
+      <th>y2_8</th>
+      <th>y2_9</th>
+      <th>y2_10</th>
+      <th>...</th>
+      <th>y2_31</th>
+      <th>y2_32</th>
+      <th>y2_33</th>
+      <th>y2_34</th>
+      <th>y2_35</th>
+      <th>y2_36</th>
+      <th>y2_37</th>
+      <th>y2_38</th>
+      <th>y2_39</th>
+      <th>y2_40</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>statistic</th>
+      <td>0.037446</td>
+      <td>0.040386</td>
+      <td>0.049549</td>
+      <td>0.043652</td>
+      <td>0.061762</td>
+      <td>0.038972</td>
+      <td>0.050765</td>
+      <td>0.046857</td>
+      <td>0.058197</td>
+      <td>0.036255</td>
+      <td>...</td>
+      <td>0.05818</td>
+      <td>0.057305</td>
+      <td>0.054980</td>
+      <td>0.034652</td>
+      <td>0.045091</td>
+      <td>0.047349</td>
+      <td>0.048678</td>
+      <td>0.038562</td>
+      <td>0.052576</td>
+      <td>0.065752</td>
+    </tr>
+    <tr>
+      <th>p-value</th>
+      <td>0.640469</td>
+      <td>0.544557</td>
+      <td>0.292741</td>
+      <td>0.444627</td>
+      <td>0.102431</td>
+      <td>0.590274</td>
+      <td>0.266534</td>
+      <td>0.357047</td>
+      <td>0.142614</td>
+      <td>0.679844</td>
+      <td>...</td>
+      <td>0.14283</td>
+      <td>0.154438</td>
+      <td>0.188977</td>
+      <td>0.732215</td>
+      <td>0.403885</td>
+      <td>0.344648</td>
+      <td>0.312579</td>
+      <td>0.603700</td>
+      <td>0.230744</td>
+      <td>0.069088</td>
+    </tr>
+  </tbody>
+</table>
+<p>2 rows × 40 columns</p>
+</div>
+
+
