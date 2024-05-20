@@ -76,3 +76,12 @@ Here are the resulting histograms for the light condition of medium light :
 
 We overlayed the distribution of the empirical underlaying gaussian distribution to show to goodness of fit.
 
+We also perform a Kolmogorov-Smirnov test to compute p-values with $H_0$ being that the different time-points are drawn from gaussian distributions : 
+
+
+y2_1 | y2_2 | y2_3 | y2_4 | y2_5 | y2_6 | y2_7 | y2_8 | y2_9 | y2_10 | ... | y2_31 | y2_32 | y2_33 | y2_34 | y2_35 | y2_36 | y2_37 | y2_38 | y2_39 | y2_40
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+0.037446 | 0.040386 | 0.049549 | 0.043652 | 0.061762 | 0.038972 | 0.050765 | 0.046857 | 0.058197 | 0.036255 | ... | 0.05818 | 0.057305 | 0.054980 | 0.034652 | 0.045091 | 0.047349 | 0.048678 | 0.038562 | 0.052576 | 0.065752
+0.640469 | 0.544557 | 0.292741 | 0.444627 | 0.102431 | 0.590274 | 0.266534 | 0.357047 | 0.142614 | 0.679844 | ... | 0.14283 | 0.154438 | 0.188977 | 0.732215 | 0.403885 | 0.344648 | 0.312579 | 0.603700 | 0.230744 | 0.069088
+
+<br class="Apple-interchange-newline">
