@@ -66,3 +66,7 @@ We confirm that this normalization has this effect :
 
 With this framework, we don't have to make any hypothesis on the nature of $\delta$ and $\epsilon$. But in order to quantify the probability of $Y(II)_{true}^{m}$ being different to $Y(II)_{true}^{WT}$, we have to assess the distribution of $\epsilon$.
 
+To this end, we display histograms of the distribution of the normalized $Y(II)$ for the WT for plate 99 (which is the plate that contains only WT). 
+
+Indeed, in this case the normalized $Y(II)$ should be equal (to a scaling factor) to $\epsilon$. This factor comes from the fact that to normalize, we remove the average of all the WT in the plate so we actually have : $Y(II)_{norm}^{WT} = \sqrt{1 - \frac{1}{384}}\epsilon$
+
