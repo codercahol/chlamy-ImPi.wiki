@@ -68,5 +68,11 @@ With this framework, we don't have to make any hypothesis on the nature of $\del
 
 To this end, we display histograms of the distribution of the normalized $Y(II)$ for the WT for plate 99 (which is the plate that contains only WT). 
 
-Indeed, in this case the normalized $Y(II)$ should be equal (to a scaling factor) to $\epsilon$. This factor comes from the fact that to normalize, we remove the average of all the WT in the plate so we actually have : $Y(II)_{norm}^{WT} = \sqrt{1 - \frac{1}{384}}\epsilon$
+Indeed, in this case the normalized $Y(II)$ should be equal (to a scaling factor) to $\epsilon$. This factor comes from the fact that to normalize, we remove the average of all the WT in the plate so we actually have : $Y(II)_{norm}^{WT} = \sqrt{1 - \frac{1}{384}}\epsilon$ where the equal symbol is the equality in law.
+
+Here are the resulting histograms for the light condition of medium light : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/a4bd33da-3698-4831-94f3-6df2c8e6fb2b)
+
+We overlayed the distribution of the empirical underlaying gaussian distribution to show to goodness of fit.
 
