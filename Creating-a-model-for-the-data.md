@@ -159,4 +159,9 @@ We also perform a Kolmogorov-Smirnov test to compute p-values with $H_0$ being t
 <p>2 rows × 40 columns</p>
 </div>
 
+We see that the p-values are well above 0.05. This means that our hypothesis of a gaussian error holds. To investigate this a bit further before using this model, we compute Q-Q plots of the those distributions to make sure that they match.
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/2882ba1c-740b-44ea-9d9a-170ce1e3cedd)
+
+We see that the Q-Q plot against a normal distribution yields very satisfying results and we can be confident that modeling $\epsilon$ by a gaussian distribution is correct.
 
