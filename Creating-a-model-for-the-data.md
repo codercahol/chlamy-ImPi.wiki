@@ -78,20 +78,6 @@ We overlayed the distribution of the empirical underlaying gaussian distribution
 
 We also perform a Kolmogorov-Smirnov test to compute p-values with $H_0$ being that the different time-points are drawn from gaussian distributions : 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
