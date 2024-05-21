@@ -30,6 +30,23 @@ We can visualize the covariance matrix by estimating it with the empirical estim
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/edc5d2fe-a48a-4b1f-808a-033a90ef4e6d)
 
 
+If we model $\epsilon$ with a diagonal covariance matrix, meaning that we neglect the interaction between different time-points, and try tu reduce the data, we get the following figures : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/935fd7cc-d0b4-4053-ac70-edf0f342813f)
+
+This figure still looks pretty different from a standard n-dimensional gaussian vector.
+
+However, when we take into account the whole estimated covariance matrix, we get : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/3162f534-9b38-402a-921b-979b3c7cbdc4)
+
+We see that the reduced data looks relatively similar to a standard gaussian vector.
+
+### Designing the test
+
+We now assume that $\epsilon$ follows $N(0_n, \Sigma)$. Let $C$ be a matrix square root of $\Sigma$, meaning that $C \cdot C^t = \Sigma$, which exists because $\Sigma$ is symmetric and definite positive. Using classical results about gaussian vectors, $C^{-1} \epsilon$ follows $N(0_n, I_n)$.
+
+Therefore, $C^{-1} Y_{norm}^{m} = C^{-1}(Y_{true}^{m} - Y_{true}^{WT}) + C^{-1} \epsilon$ and under the null hypothesis that $Y_{true}^{m} = Y_{true}^{WT}$, $C^{-1} Y_{norm}^{m}$ follows $N(0_n, I_n)$.
 
 
 
