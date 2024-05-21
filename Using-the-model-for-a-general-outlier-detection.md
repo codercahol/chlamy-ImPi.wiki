@@ -11,7 +11,6 @@ We can visualize $\epsilon$ by plotting $Y(II)^WT_{norm}$ :
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/97fc04b0-18d0-4530-b531-30f5ad2de982)
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/3aa4248f-4cda-495f-a61b-f436a84f5530)
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/32466563-9280-42cc-8820-4f720331bf10)
-![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/fdec9a78-ca8b-475b-9712-9c088cc2fda6)
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/6c2bf008-9519-4e52-ac4b-b474b5d79bc0)
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/85a0af88-db7a-420d-a544-8da83d075c04)
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/05723abd-7b2d-4005-8d42-af2d804a28fa)
