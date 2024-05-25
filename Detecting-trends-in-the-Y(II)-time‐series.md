@@ -28,6 +28,10 @@ When using cross validation on each of the time-series, we find mostly two types
 
 In order to keep the information of the shape that can be interesting we choose $\sigma = 10$.
 
+# Quantifying the trends
 
+Based on this smoothing, we can quantify the amount of variation of a given mutant relative to the WT. This feature is interesting because variation of the time-series relative to the WT likely translates into biological mechanisms, so the more variation we have, the more the mechanisms involved should be strong. This is thus an additional information to the starting point or the average value of the Y(II).
+
+To quantify it, we introduce the total variation of the smoothed Y(II). For a function f, we have : $TV(f) = \int_{0}^{T} |f'(t)|dt$.
 
 
