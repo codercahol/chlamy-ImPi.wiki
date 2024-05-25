@@ -34,4 +34,12 @@ Based on this smoothing, we can quantify the amount of variation of a given muta
 
 To quantify it, we introduce the total variation of the smoothed Y(II). For a function f, we have : $TV(f) = \int_{0}^{T} |f'(t)|dt$.
 
+As the WT should be mostly flat, we expect this TV to be small. And like before, we look at the distribution of the TV of the WT to define outliers in terms of TV, meaning mutants that have a significant variation over time relative to the WT.
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/f49e1d86-eaef-4afe-8954-6982b4d41f8d)
+
+The distribution looks very close to a log normal distribution (according to visual inspection as well as a Kolmogorov-Smirov test), so we use it to determine quantiles.
+
+Using a p-value of 0.05, we can then define this new type of outliers. We find 11937 outliers out of 53523 mutants and light conditions. As expected, we have a false positive rate of outliers among WT of 4.7%.
+
 
