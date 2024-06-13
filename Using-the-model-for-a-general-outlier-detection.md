@@ -48,6 +48,9 @@ We now assume that $\epsilon$ follows $N(0_n, \Sigma)$. Let $C$ be a matrix squa
 
 Therefore, $C^{-1} Y_{norm}^{m} = C^{-1}(Y_{true}^{m} - Y_{true}^{WT}) + C^{-1} \epsilon$ and under the null hypothesis that $Y_{true}^{m} = Y_{true}^{WT}$, $C^{-1} Y_{norm}^{m}$ follows $N(0_n, I_n)$.
 
+In this setting, under the null hypothesis, we have n i.i.d. observation of the random standard gaussian variable $\epsilon^m$. We can thus use the Central Limit Theorem to find a 95% confidence interval of the average, around 0. The probability of a mutant have the same phenotype as the WT and being out of this interval is 5%. So we use this average to set apart outliers. 
+We check that the false positive rate on the WT with our method is around 5%, which is the case.
+
 
 
 
