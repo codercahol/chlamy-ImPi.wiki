@@ -7,19 +7,6 @@ This suggests a simple yet more robust feature extraction : the mean of the time
 
 We start by extracting the features on the mutant level data. The data is summed up in this table 
 <div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -308,4 +295,8 @@ We start by extracting the features on the mutant level data. The data is summed
 </table>
 <p>8170 rows × 25 columns</p>
 </div>
+
+Apply PCA on this data yields the following plot where the green points correspond to WT data : 
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/80451bd3-215e-4c0d-8c3b-fb5c908131fd)
+
 
