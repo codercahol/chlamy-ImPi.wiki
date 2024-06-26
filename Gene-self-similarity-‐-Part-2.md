@@ -24,7 +24,7 @@ Here is an illustration of the process for Cre09.g400850 in 20h HL :
 
 # Gene averaging
 
-Since we have flagged the mutants that do not represent the "real" phenotype of the gene they are associated to, the rest of them have the same "$Y_II_true$". Therefore, we can get a better estimate of the true phenotype by averaging the remaining mutants by gene. Whatever model we use for epsilon, this will reduce the variance, and thus the noise of each gene real phenotype.
+Since we have flagged the mutants that do not represent the "real" phenotype of the gene they are associated to, the rest of them have the same "$Y(II)_true$". Therefore, we can get a better estimate of the true phenotype by averaging the remaining mutants by gene. Whatever model we use for epsilon, this will reduce the variance, and thus the noise of each gene real phenotype.
 
 It also allows us to focus on grouping genes and biological functions together rather than mutants that do not hold a lot of biological meaning.
 
