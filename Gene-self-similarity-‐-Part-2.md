@@ -22,6 +22,12 @@ Here is an illustration of the process for Cre09.g400850 in 20h HL :
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/2810fff5-b6b6-445f-b3be-afa138a3fe0c)
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/709dd0fa-b57f-4710-9c85-92240289d621)
 
+# Gene averaging
+
+Since we have flagged the mutants that do not represent the "real" phenotype of the gene they are associated to, the rest of them have the same "$Y_II_true$". Therefore, we can get a better estimate of the true phenotype by averaging the remaining mutants by gene. Whatever model we use for epsilon, this will reduce the variance, and thus the noise of each gene real phenotype.
+
+It also allows us to focus on grouping genes and biological functions together rather than mutants that do not hold a lot of biological meaning.
+
 
 
 
