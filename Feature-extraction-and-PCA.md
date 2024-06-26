@@ -297,6 +297,27 @@ We start by extracting the features on the mutant level data. The data is summed
 </div>
 
 Apply PCA on this data yields the following plot where the green points correspond to WT data : 
-![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/80451bd3-215e-4c0d-8c3b-fb5c908131fd)
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/ad2d07c1-0f19-4628-b26e-fd8587226d7b)
+
+We also overlay gene information onto this plot. The mutants with the same color are associated with the same gene : 
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/a0d16821-aa19-4b5a-b6fb-1f5c72d5a280)
+
+We see that they don't necessarily cluster together well but they are usually relatively close, at least along one component.
+
+However, it looks like the first two components of the PCA capture relatively well the similarity between time-series. If you look at a small region, here is what we have : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/061b8869-acae-4d66-920f-574bbf6afca9)
+
+And some of the corresponding mutants : 
+
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/62a21bf7-dcb2-4878-ad71-8d11d4103111)
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/34c3bf05-3fec-411e-ab3a-4d6f703e407c)
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/1b2c786f-ee03-4926-a684-c481782c0cb4)
+
+
+
+That's why we decide to apply PCA on the gene level.
+
+
 
 
