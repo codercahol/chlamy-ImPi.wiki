@@ -296,7 +296,12 @@ We start by extracting the features on the mutant level data. The data is summed
 <p>8170 rows × 25 columns</p>
 </div>
 
-Apply PCA on this data yields the following plot where the green points correspond to WT data : 
+We first take a look at the correlation between the different features. 
+![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/0e6dbd47-c593-4321-9932-47a34d6d6e0d)
+
+We see that the means and the slopes are each very correlated but the mean is much less correlated with the slope. This suggest that PCA is a good approach as it will take those correlations into account to render finer patterns.
+
+Applying PCA on this data yields the following plot where the green points correspond to WT data : 
 ![image](https://github.com/codercahol/chlamy-ImPi/assets/129008603/ad2d07c1-0f19-4628-b26e-fd8587226d7b)
 
 We also overlay gene information onto this plot. The mutants with the same color are associated with the same gene : 
